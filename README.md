@@ -77,7 +77,7 @@ kr2-bootstrap-shop/
 
 ## Публикация
 
-При публикации через GitHub Pages добавьте сюда адрес опубликованного сайта.
+https://vbgh7224.github.io/kr2-bootstrap-shop/
 
 ## Автор
 
